@@ -25,7 +25,8 @@ jobs:
 
       - name: Generate Android platform files
         run: flutter create --platforms=android .
-
+      - name: Configure Firebase
+        run: cp google-services.json android/app/google-services.json
       - name: Get dependencies
         run: flutter pub get
 
