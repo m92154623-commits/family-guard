@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177393584550",
+    "project_id": "family-guard-7c3ca",
+    "storage_bucket": "family-guard-7c3ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177393584550:android:568b7f93c5049486576767",
+        "android_client_info": {
+          "package_name": "com.example.family_guard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF2YzfOhqj3d0XpV-54Kh5ZO8phTMQXGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
